@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ProfilePostgres</AssemblyName>
+    <RootNamespace>ProfilePostgres</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>PostgreSQL Profiler</Product>
+    <Company>RubielGelis</Company>
+    <Description>Aplicativo de escritorio Windows para trazar procesos SQL en PostgreSQL con interfaz estilo SQL Server Profiler.</Description>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Npgsql" Version="8.0.5" />
+  </ItemGroup>
+
+</Project>
